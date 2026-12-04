@@ -1,0 +1,81 @@
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #d8d8d8;
+            color: #212529;
+        }
+
+        
+        .bg-navy {
+            background-color: #1e3a5f;
+        }
+
+        .text-navy {
+            color: #1e3a5f;
+        }
+
+        .bg-amber {
+            background-color: #f49750;
+            color: #1e3a5f;
+        }
+
+        .text-amber {
+            color: #e98031;
+        }
+
+        .btn-white {
+            background-color: #eeeeee;
+            color: #1e3a5f;
+            font-weight: 600;
+        }
+
+        .btn-white:hover {
+            background-color: #b45309;
+            color: #ffffff;
+        }
+
+        .btn-navy {
+            background-color: #1e3a5f;
+            color: #e4e4e4;
+            font-weight: 600;
+        }
+
+        .btn-navy:hover {
+            background-color: #b45309;
+            color: #ffffff;
+        }
+        
+        .hero-banner {
+            background: linear-gradient(rgba(30, 58, 95, 0.82), rgba(30, 58, 95, 0.82)), 
+                        url(https://images.pexels.com/photos/12306417/pexels-photo-12306417.jpeg?cs=tinysrgb&dpr=1&w=500);
+            color: rgb(249, 249, 249);
+            padding: 110px 0;
+        }
+
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        /* Photo Gallery Image Styling */
+        .gallery-img {
+            height: 230px;
+            object-fit: cover;
+            border-radius: 6px;
+            transition: transform 0.3s;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.03);
+        }
+
+       
+        section {
+            padding-top: 70px;
+            padding-bottom: 70px;
+        }
+  

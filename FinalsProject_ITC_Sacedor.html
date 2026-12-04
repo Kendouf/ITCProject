@@ -1,0 +1,731 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakbay Guides | Accredited Tour Guide Directory</title>
+    
+    <!-- BOOTSTRAP PANG STYLE -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="Pangstyle.css">
+   
+</head>
+<body>
+
+    <!--NAV BAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-amber" href="#home"><strong>Lakbay Guides</strong></a>
+
+            <!-- HAMBURGER PANG MOBILE -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" btn></button>
+            
+            <!-- MGA LINKS -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li><a class="nav-link" href="#home">Home</a></li>
+                    <li><a class="nav-link" href="#about">About</a></li>
+                    <li><a class="nav-link" href="#guides">Guides</a></li>
+                    <li><a class="nav-link" href="#calculator">Rate Estimator</a></li>
+                    <li><a class="nav-link" href="#accreditation">Accreditation & Tips</a></li>
+                    <li><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME/BANNER -->
+    <header id="home" class="hero-banner">
+        <div class="container">
+            <h1 class="mb-4"><strong>Connect With Trusted Local Tour Guides</strong></h1>
+            <p>
+                Explore authentic destinations through the eyes of licensed local experts. 
+                Compare skills, check hourly rates, and contact guides directly with zero middleman fees.
+            </p>
+            <div>
+                <a href="#guides" class="btn btn-white btn-md">Browse Tour Guides</a>
+                <a href="#calculator" class="btn btn-white btn-md">Estimate Tour Cost</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- PANG EME EME-->
+    <div class="bg-white border-bottom">
+        <div class="container">
+            <div class="row text-center p-3">
+                <div class="col-md-4">
+                    <h5 class="text-amber"><strong>Accredited</strong></h5>
+                    <p class="text-navy"><small>Verified Department of Tourism licenses.</small></p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-amber"><strong>Multilingual Experts</strong></h5>
+                    <p class="text-navy"><small>Guides fluent in English, Tagalog, Spanish & Japanese.</small></p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-amber"><strong>Direct Contact</strong></h5>
+                    <p class="text-navy"><small>Message guides directly to plan custom trips.</small></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="bg-light">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                <div class="text-center p-5 text-white d-flex flex-column justify-content-center" style="background-color:#1e3a5f; min-height:300px;">
+                    <h3><strong>Lakbay Guides</strong></h3>
+                    <p>Accredited local tour guides, welcoming tourists to discover the Philippines.</p>
+                </div>
+            </div>
+                <div class="col-lg-6">
+                    <h6 class="text-amber"><strong>ABOUT OUR PLATFORM</strong></h6>
+                    <h2 class="text-navy"><strong>Supporting Local Guides & Safe Travel</strong></h2>
+                    <p class="text-secondary">
+                        <strong><i>Lakbay Guides</strong> was created to help tourists easily discover independent, accredited tour guides.</i> 
+                    </p>
+                    <p class="text-secondary">
+                        <i>we connect travelers with certified individuals who share genuine cultural insights, history, and hidden food spots while earning fair hourly rates.</i>
+                    </p>
+                    <div class="row mt-4 text-center">
+                        <div class="col-4">
+                            <div class="p-3 bg-white border">
+                                <h4 class="text-navy"><strong>50+</strong></h4>
+                                <small class="text-muted">Accredited Guides</small>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="p-3 bg-white border">
+                                <h4 class="text-navy"><strong>4.9/5</strong></h4>
+                                <small class="text-muted">Traveler Rating</small>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="p-3 bg-white border">
+                                <h4 class="text-navy"><strong>100%</strong></h4>
+                                <small class="text-muted">Verified IDs</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FILTER NG TOURGUIDE -->
+    <section id="guides" class="bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h6 class="text-amber"><strong>DIRECTORY</strong></h6>
+                <h2 class="text-navy"><strong>Meet Our Accredited Tour Guides</strong></h2>
+                <p class="text-muted">Search by name or filter by language, specialty, and hourly rate.</p>
+            </div>
+
+            
+            <div class="card bg-light p-4 mb-5 border">
+                <div class="row g-3">
+                    <!-- PANGALAN -->
+                    <div class="col-md-3">
+                        <label for="searchName" class="form-label small"><strong>Search Guide Name</strong></label>
+                        <input type="text" id="searchName" class="form-control" placeholder="e.g. Maria, Kenji...">
+                    </div>
+
+                    <!-- LANGUAGE -->
+                    <div class="col-md-3">
+                        <label for="filterLanguage" class="form-label small"><strong>Language</strong></label>
+                        <select id="filterLanguage" class="form-select">
+                            <option value="all">All Languages</option>
+                            <option value="English">English</option>
+                            <option value="Tagalog">Tagalog</option>
+                            <option value="Japanese">Chinese</option>
+                            <option value="Spanish">Spanish</option>
+                        </select>
+                    </div>
+
+                    <!-- SAN MAGALING -->
+                    <div class="col-md-3">
+                        <label for="filterSpecialty" class="form-label small"><strong>Specialty</strong></label>
+                        <select id="filterSpecialty" class="form-select">
+                            <option value="all">All Specialties</option>
+                            <option value="History">History & Heritage</option>
+                            <option value="Food">Food & Culinary</option>
+                            <option value="Nature">Nature & Hiking</option>
+                            <option value="City">City & Architecture</option>
+                        </select>
+                    </div>
+
+                    <!-- PRESYO -->
+                    <div class="col-md-3">
+                        <label for="filterPrice" class="form-label small"><strong>Max Hourly Rate</strong></label>
+                        <select id="filterPrice" class="form-select">
+                            <option value="all">Any Price</option>
+                            <option value="25">Up to $25 / hr</option>
+                            <option value="30">Up to $30 / hr</option>
+                            <option value="40">Up to $40 / hr</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mt-3">
+                    <button type="button" class="btn btn-sm btn-navy">Reset Filters</button>
+                </div>
+            </div>
+
+            <!-- ENGK ENGOT WALANG GANON -->
+            <div id="noResultsMessage" class="alert alert-warning text-center d-none">
+                No tour guides match your selected filters. Try clicking "Reset Filters".
+            </div>
+
+            <!-- YUNG MGA GUIDE -->
+            <div class="row g-4" id="guideCardsContainer">
+                
+                <!-- Maria Santos -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 guide-card">
+                        <img src="https://i.pinimg.com/736x/db/da/82/dbda823e9cb592516ab788fabf32204f.jpg" class="card-img-top" alt="Portrait of tour guide Maria Santos">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-amber">History</span>
+                                <span class="text-warning small"><strong>Stars: 4.9</strong></span>
+                            </div>
+                            <h5 class="card-title"><strong>Maria Santos</strong></h5>
+                            <p class="text-muted small mb-2">Manila, Philippines</p>
+                            <p class="small mb-2"><strong>Languages:</strong> English, Tagalog</p>
+                            <p class="card-text small text-secondary">Licensed historian specializing in Intramuros heritage walks and cultural museums.</p>
+                            <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                                <span class="fw-bold text-success fs-5">$25/hr</span>
+                                <button class="btn btn-navy btn-sm bg-navy text-white" data-bs-toggle="modal" data-bs-target="#guideModal1">View Profile</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kenji Sato -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 guide-card">
+                        <img src="https://i.pinimg.com/1200x/46/d9/13/46d91369392df8b4e19be05434c12da7.jpg" class="card-img-top" alt="Portrait of tour guide Kenji Sato">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-amber">Food</span>
+                                <span class="text-warning small"><strong>Stars: 5.0</strong></span>
+                            </div>
+                            <h5 class="card-title fw-bold">Kenji Sato</h5>
+                            <p class="text-muted small mb-2">Binondo, Philippines</p>
+                            <p class="small mb-2"><strong>Languages:</strong> English, Chinese</p>
+                            <p class="card-text small text-secondary">Former chef guiding travelers in Binondo and authentic eateries.</p>
+                            <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                                <span class="fw-bold text-success fs-5">$15/hr</span>
+                                <button class="btn btn-navy btn-sm bg-navy text-white" data-bs-toggle="modal" data-bs-target="#guideModal2">View Profile</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carlos Mendoza -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 guide-card">
+                        <img src="https://i.pinimg.com/736x/0c/0e/4c/0c0e4cf79680400c07d5d06b7b6d49da.jpg" class="card-img-top" alt="Portrait of tour guide Carlos Mendoza">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-amber">Nature</span>
+                                <span class="text-warning small"><strong>Stars: 4.8</strong></span>
+                            </div>
+                            <h5 class="card-title fw-bold">Carlos Mendoza</h5>
+                            <p class="text-muted small mb-2">Baguio & Cordillera</p>
+                            <p class="small mb-2"><strong>Languages:</strong> English, Spanish</p>
+                            <p class="card-text small text-secondary">Certified eco-tour guide offering scenic mountain trails, pine forest hikes, and farm visits.</p>
+                            <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                                <span class="fw-bold text-success fs-5">$28/hr</span>
+                                <button class="btn btn-navy btn-sm bg-navy text-white" data-bs-toggle="modal" data-bs-target="#guideModal3">View Profile</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Elena Reyes -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 guide-card">
+                        <img src="https://i.pinimg.com/736x/24/a8/50/24a850a4a9a507bc0b2719e060419f1c.jpg" class="card-img-top" alt="Portrait of tour guide Elena Reyes">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-amber">City</span>
+                                <span class="text-warning fw-bold small">Stars: 4.9</span>
+                            </div>
+                            <h5 class="card-title fw-bold">Elena Reyes</h5>
+                            <p class="text-muted small mb-2">Cebu City, Philippines</p>
+                            <p class="small mb-2"><strong>Languages:</strong> English, Tagalog, Spanish</p>
+                            <p class="card-text small text-secondary">Architecture graduate leading city landmark tours, art districts, and coastal sightseeing.</p>
+                            <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                                <span class="fw-bold text-success fs-5">$30/hr</span>
+                                <button class="btn btn-navy btn-sm bg-navy text-white" data-bs-toggle="modal" data-bs-target="#guideModal4">View Profile</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section id="calculator" class="bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <div class="card shadow-lg border-0 p-4">
+                        <div class="mb-4">
+                            <h6 class="fw-bold text-amber">BUDGET PLANNER</h6>
+                            <h2 class="fw-bold text-navy">Tour Rate Estimator</h2>
+                            <p class="text-muted small">Select a guide, enter your tour hours and group size to estimate the total cost.</p>
+                        </div>
+
+                        <form>
+                            <!-- CHOOSE YOUR FIGHTER -->
+                            <div class="mb-3">
+                                <label for="calcGuide" class="form-label fw-bold">1. Choose a Tour Guide</label>
+                                <select id="calcGuide" class="form-select">
+                                    <option value="25">Maria Santos - History ($25 / hour)</option>
+                                    <option value="15">Kenji Sato - Food ($15 / hour)</option>
+                                    <option value="28">Carlos Mendoza - Nature ($28 / hour)</option>
+                                    <option value="30">Elena Reyes - City ($30 / hour)</option>
+                                </select>
+                            </div>
+
+                            <div class="row g-3 mb-4">
+                                <!-- GANO KATAGAL -->
+                                <div class="col-md-6">
+                                    <label for="calcHours" class="form-label fw-bold">2. Tour Duration (Hours)</label>
+                                    <input type="number" id="calcHours" class="form-control" value="3" min="1" max="12">
+                                </div>
+
+                                <!-- ILAN SA GRUPO -->
+                                <div class="col-md-6">
+                                    <label for="calcGroup" class="form-label fw-bold">3. Group Size (People)</label>
+                                    <input type="number" id="calcGroup" class="form-control" value="2" min="1" max="20">
+                                    <small class="text-muted">Groups larger than 4 add $5/hr per extra guest.</small>
+                                </div>
+                            </div>
+
+                            <!-- CALCULATE NA -->
+                            <button type="button" class="btn btn-amber w-100 py-2 fs-5 mb-3">Calculate Estimated Total</button>
+
+                            <!-- DITO LALABAS RESULT -->
+                            <div class="p-3 bg-navy text-white rounded text-center">
+                                <span class="d-block small text-light">Estimated Tour Cost:</span>
+                                <span id="totalPrice" class="display-6 fw-bold text-warning">$75.00</span>
+                                <small id="rateBreakdown" class="d-block text-light mt-1">3 hours x $25/hr (Standard group rate)</small>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PANO PUMILI -->
+    <section id="accreditation" class="bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h6 class="fw-bold text-amber">SAFETY & QUALITY</h6>
+                <h2 class="fw-bold text-navy">Accreditation & Hiring Tips</h2>
+                <p class="text-muted">How we verify our guides and tips to ensure a great tour experience.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- LEFT: INFO  -->
+                <div class="col-lg-6">
+                    <h4 class="fw-bold text-navy mb-3">Our Accreditation Standards</h4>
+                    <div class="card mb-3 border-4 border-black">
+                        <div class="card-body">
+                            <h5 class="fw-bold">1. Official Tourism License</h5>
+                            <p class="text-muted small">Every guide must submit a valid Department of Tourism (DOT) or national equivalent tour guide ID card before being listed.</p>
+                        </div>
+                    </div>
+                    <div class="card mb-3 border-start border-4 border-black">
+                        <div class="card-body">
+                            <h5 class="fw-bold">2. First Aid & Emergency Training</h5>
+                            <p class="text-muted small">Guides complete basic life support and safety orientation so travelers are protected during city walks and nature hikes.</p>
+                        </div>
+                    </div>
+                    <div class="card border-start border-4 border-black">
+                        <div class="card-body">
+                            <h5 class="fw-bold">3. Verified Language Fluency</h5>
+                            <p class="text-muted small">Guides undergo conversational interviews to verify their proficiency in the languages listed on their profile.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: HIRING NA TIPS-->
+                <div class="col-lg-6">
+                    <h4 class="fw-bold text-navy mb-3">Tips for Choosing a Guide</h4>
+                    <div class="accordion" id="tipsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#tipOne">
+                                    Tip #1: Match the Guide's Specialty to Your Interests
+                                </button>
+                            </h2>
+                            <div id="tipOne" class="accordion-collapse collapse show" data-bs-parent="#tipsAccordion">
+                                <div class="accordion-body text-secondary small">
+                                    If you love local street food, pick a Culinary specialist. If you want deep historical dates and museum context, choose a History-accredited guide.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#tipTwo">
+                                    Tip #2: Message the Guide Before Booking
+                                </button>
+                            </h2>
+                            <div id="tipTwo" class="accordion-collapse collapse" data-bs-parent="#tipsAccordion">
+                                <div class="accordion-body text-secondary small">
+                                    Use the contact details in the guide's profile to discuss walking pace, wheelchair accessibility, or food allergies before finalizing your schedule.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#tipThree">
+                                    Tip #3: Confirm What Is Included in the Hourly Rate
+                                </button>
+                            </h2>
+                            <div id="tipThree" class="accordion-collapse collapse" data-bs-parent="#tipsAccordion">
+                                <div class="accordion-body text-secondary small">
+                                    Hourly rates cover the guide's professional time and expertise. Museum entrance tickets, public transit fares, and meals are usually paid separately during the tour.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MGA PICTURE -->
+    <section id="gallery" class="bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h6 class="text-uppercase fw-bold text-amber">Tour Highlights</h6>
+                <h2 class="fw-bold text-navy">Photo Gallery</h2>
+                <p class="text-muted">Memorable moments captured during recent private guided tours.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4 col-sm-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://i.pinimg.com/736x/92/88/83/9288834dbf57e96fd413cd19b3a75f12.jpg" class="gallery-img w-100" alt="Tourists walking through historic stone walls in Intramuros">
+                        <div class="card-body">
+                            <h6 class="fw-bold mb-1">Historic Walled City Walk</h6>
+                            <small class="text-muted">Tour led by Maria Santos</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://i.pinimg.com/736x/b3/93/7a/b3937a15d4d50e110f59e1cc7c467715.jpg" class="gallery-img w-100" alt="Fresh seafood and local dishes at Tokyo street market">
+                        <div class="card-body">
+                            <h6 class="fw-bold mb-1">Morning Market Tasting</h6>
+                            <small class="text-muted">Tour led by Kenji Sato</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://d3fphkxyf5o5bm.cloudfront.net/image-resize/format=webp,w=1200/QwRY54Li1HMwD7oNfosIKyRh7G3GxbbiJmKOpGD42u" class="gallery-img w-100" alt="Green pine mountain trail in Baguio Cordillera">
+                        <div class="card-body">
+                            <h6 class="fw-bold mb-1">Pine Ridge Eco-Hike</h6>
+                            <small class="text-muted">Tour led by Carlos Mendoza</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEfDx_D4NbGe0g7beSaJQmlE5p1HhMW-6OsEaFBUF45Q&s=10" class="gallery-img w-100" alt="Historic architecture and plaza in Cebu City">
+                        <div class="card-body">
+                            <h6 class="fw-bold mb-1">Old & Modern Architecture</h6>
+                            <small class="text-muted">Tour led by Elena Reyes</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://intramuros.gov.ph/wp-content/uploads/2022/07/0-02-06-594c9a408afdf301c511ef93ea3220391263c8de99415adee0d93035d2d6d596_1c6dad7832f91d.jpg" class="gallery-img w-100" alt="Traditional woven crafts at a local artisan market">
+                        <div class="card-body">
+                            <h6 class="fw-bold mb-1">Local Crafts & Culture</h6>
+                            <small class="text-muted">Tour led by Maria Santos</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSprwrXcbwM5ZR_UqxhocE-ylUvEBsNsbRDNVcMRfuYvrdTtNC1y4CHk4&s=10" class="gallery-img w-100" alt="Scenic ocean sunset view at the end of a city tour">
+                        <div class="card-body">
+                            <h6 class="fw-bold mb-1">Harbor Sunset Promenade</h6>
+                            <small class="text-muted">Tour led by Elena Reyes</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="bg-white">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Contact Form -->
+                <div class="col-lg-6">
+                    <h6 class="text-uppercase fw-bold text-amber">Inquiries</h6>
+                    <h2 class="fw-bold text-navy mb-3">Contact Us or Request a Guide</h2>
+                    <p class="text-muted mb-4">Have a question about accreditation or want help matching with a guide? Fill out the form below.</p>
+
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="userName" class="form-label fw-bold">Full Name</label>
+                            <input type="text" id="userName" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="userEmail" class="form-label fw-bold">Email Address</label>
+                            <input type="email" id="userEmail" class="form-control" placeholder="name@example.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="selectedGuideContact" class="form-label fw-bold">Guide to Contact (Optional)</label>
+                            <select id="selectedGuideContact" class="form-select">
+                                <option value="General Support">General Directory Support</option>
+                                <option value="Maria Santos">Maria Santos (Manila - History)</option>
+                                <option value="Kenji Sato">Kenji Sato (Binondo - Food)</option>
+                                <option value="Carlos Mendoza">Carlos Mendoza (Cordillera - Nature)</option>
+                                <option value="Elena Reyes">Elena Reyes (Cebu - City)</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="userMessage" class="form-label fw-bold">Message / Tour Dates</label>
+                            <textarea id="userMessage" class="form-control" rows="4" placeholder="Tell us your preferred tour dates and group size..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-navy">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- CONTACT PARA SA MGA GUIDE -->
+                <div class="col-lg-6">
+                    <div class="card bg-navy text-white p-4 h-100">
+                        <h3 class="fw-bold mb-3">Direct Guide Contact Directory</h3>
+                        <p class="text-light small mb-4">Prefer to email or call a guide directly? Use their verified contact details below:</p>
+                        
+                        <ul class="list-group list-group-flush rounded">
+                            <li class="list-group-item">
+                                <strong>Maria Santos</strong><br>
+                                <small class="text-muted">maria.santos@LakbayGuides.example.com | +63 123 456 7891</small>
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Kenji Sato</strong><br>
+                                <small class="text-muted">kenji.sato@LakbayGuides.example.com | +63 123 456 7891</small>
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Carlos Mendoza</strong><br>
+                                <small class="text-muted">carlos.mendoza@LakbayGuides.example.com | +63 123 456 7891</small>
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Elena Reyes</strong><br>
+                                <small class="text-muted">elena.reyes@LakbayGuides.example.com | +63 123 456 7891</small>
+                            </li>
+                        </ul>
+
+                        <div class="mt-4 pt-3 border-top border-secondary small">
+                            <p class="mb-1"><strong>Main Office:</strong> 123 Example Street, Manila, Philippines</p>
+                            <p class="mb-0"><strong>Support Hours:</strong> Mon - Sat, 8:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFILE NUNG MGA GUIDE -->
+
+    <!-- Modal 1: Maria Santos -->
+    <div class="modal fade" id="guideModal1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-navy text-white">
+                    <h5 class="modal-title fw-bold">Maria Santos - Accredited History Guide</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-4 text-center">
+                            <img src="https://i.pinimg.com/736x/db/da/82/dbda823e9cb592516ab788fabf32204f.jpg" alt="Maria Santos" class="img-fluid rounded mb-2">
+                            <p class="fw-bold text-success mt-2 mb-0">$25.00 / hour</p>
+                        </div>
+                        <div class="col-md-8">
+                            <h6 class="fw-bold text-navy">Biography</h6>
+                            <p class="small text-secondary">Hello! I'm Maria, a licensed historian with 7 years of guiding experience in Manila. I love sharing stories behind Spanish colonial architecture, WWII landmarks, and Filipino heritage.</p>
+                            
+                            <h6 class="fw-bold text-navy">Tours Offered</h6>
+                            <ul class="small text-secondary">
+                                <li>Intramuros Walled City & Fort Santiago Walking Tour (3 hrs)</li>
+                                <li>National Museum Art & Anthropology Deep Dive (4 hrs)</li>
+                                <li>Old Manila Heritage & Local Cafe Walk (3 hrs)</li>
+                            </ul>
+
+                            <h6 class="fw-bold text-navy">Traveler Testimonial</h6>
+                            <div class="bg-light p-2 rounded small fst-italic">
+                                "Maria was punctual, warm, and answered every single history question our family asked!" — <strong>Sarah Jenkins</strong>
+                            </div>
+
+                            <hr>
+                            <p class="small mb-0"><strong>Direct Contact:</strong> maria.santos@LakbayGuides.example.com | +63 123 456 7891</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+                    <a href="#contact" class="btn btn-amber btn-sm" data-bs-dismiss="modal">Message Maria</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Kenji Sato -->
+    <div class="modal fade" id="guideModal2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-navy text-white">
+                    <h5 class="modal-title fw-bold">Kenji Sato — Accredited Culinary Guide</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-4 text-center">
+                            <img src="https://i.pinimg.com/1200x/46/d9/13/46d91369392df8b4e19be05434c12da7.jpg" alt="Kenji Sato" class="img-fluid rounded mb-2">
+                            <p class="fw-bold text-success mt-2 mb-0">$15.00 / hour</p>
+                        </div>
+                        <div class="col-md-8">
+                            <h6 class="fw-bold text-navy">Biography</h6>
+                            <p class="small text-secondary">Ni hao! As a former chef and certified tour guide, I introduce travelers to family-run shops and Binondo market stalls.</p>
+                            
+                            <h6 class="fw-bold text-navy">Tours Offered</h6>
+                            <ul class="small text-secondary">
+                                <li>Binondo Morning Food Crawl & Chinese Breakfast Experience (3 hrs)</li>
+                                <li>Binondo Heritage Streets & Hidden Food Gems Tour (4 hrs)</li>
+                                <li>Binondo Chinatown Cultural Walk & Traditional Snacks Tour (3 hrs)</li>
+                            </ul>
+
+                            <h6 class="fw-bold text-navy">Traveler Testimonial</h6>
+                            <div class="bg-light p-2 rounded small fst-italic">
+                                "Best food experience of our trip! Kenji helped us order dishes we never could have read on our own." — <strong>Mark Rivera</strong>
+                            </div>
+
+                            <hr>
+                            <p class="small mb-0"><strong>Direct Contact:</strong> kenji.sato@LakbayGuides.example.com | +63 123 456 7891</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+                    <a href="#contact" class="btn btn-amber btn-sm" data-bs-dismiss="modal">Message Kenji</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Carlos Mendoza -->
+    <div class="modal fade" id="guideModal3" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-navy text-white">
+                    <h5 class="modal-title fw-bold">Carlos Mendoza — Accredited Eco-Nature Guide</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-4 text-center">
+                            <img src="https://i.pinimg.com/736x/0c/0e/4c/0c0e4cf79680400c07d5d06b7b6d49da.jpg" alt="Carlos Mendoza" class="img-fluid rounded mb-2">
+                            <p class="fw-bold text-success mt-2 mb-0">$28.00 / hour</p>
+                        </div>
+                        <div class="col-md-8">
+                            <h6 class="fw-bold text-navy">Biography</h6>
+                            <p class="small text-secondary">I am a certified mountain and eco-tourism guide based in Baguio. I specialize in safe beginner-to-intermediate forest hikes, bird watching, and local strawberry & coffee farm tours.</p>
+                            
+                            <h6 class="fw-bold text-navy">Tours Offered</h6>
+                            <ul class="small text-secondary">
+                                <li>Yellow Trail Pine Forest Morning Hike (3 hrs)</li>
+                                <li>Benguet Highland Coffee Farm & Roastery Tour (4 hrs)</li>
+                                <li>Botanical Garden & Scenic Overlook Walk (2 hrs)</li>
+                            </ul>
+
+                            <h6 class="fw-bold text-navy">Traveler Testimonial</h6>
+                            <div class="bg-light p-2 rounded small fst-italic">
+                                "Carlos kept a great pace for our kids and knew every single plant and bird along the trail!" — <strong>Claire Santos</strong>
+                            </div>
+
+                            <hr>
+                            <p class="small mb-0"><strong>Direct Contact:</strong> carlos.mendoza@LakbayGuides.example.com | +63 123 456 7891</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+                    <a href="#contact" class="btn btn-amber btn-sm" data-bs-dismiss="modal">Message Carlos</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Elena Reyes -->
+    <div class="modal fade" id="guideModal4" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-navy text-white">
+                    <h5 class="modal-title fw-bold">Elena Reyes — Accredited City & Architecture Guide</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-4 text-center">
+                            <img src="https://i.pinimg.com/736x/24/a8/50/24a850a4a9a507bc0b2719e060419f1c.jpg" alt="Elena Reyes" class="img-fluid rounded mb-2">
+                            <p class="fw-bold text-success mt-2 mb-0">$30.00 / hour</p>
+                        </div>
+                        <div class="col-md-8">
+                            <h6 class="fw-bold text-navy">Biography</h6>
+                            <p class="small text-secondary">Hi! I'm Elena, an architecture graduate and licensed Cebu city guide. I love showing visitors how historic churches, modern business districts, and coastal landmarks blend together.</p>
+                            
+                            <h6 class="fw-bold text-navy">Tours Offered</h6>
+                            <ul class="small text-secondary">
+                                <li>Cebu Heritage Monuments & Colon Street Walk (3 hrs)</li>
+                                <li>Modern Cebu Skyline & Art Gallery Tour (4 hrs)</li>
+                                <li>Coastal Promenade & Sunset Photography Walk (3 hrs)</li>
+                            </ul>
+
+                            <h6 class="fw-bold text-navy">Traveler Testimonial</h6>
+                            <div class="bg-light p-2 rounded small fst-italic">
+                                "Elena's architectural insights made walking around the city so fascinating. Highly recommended!" — <strong>David Chen</strong>
+                            </div>
+
+                            <hr>
+                            <p class="small mb-0"><strong>Direct Contact:</strong> elena.reyes@LakbayGuides.example.com | +63 123 456 7891</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+                    <a href="#contact" class="btn btn-amber btn-sm" data-bs-dismiss="modal">Message Elena</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy text-white py-4 text-center">
+        <div class="container">
+            <p class="mb-1 fw-bold">Lakbay Guides - Accredited Tour Guide Directory</p>
+        </div>
+    </footer>
+
+    <!-- BOOTSTRAP NG JS) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
